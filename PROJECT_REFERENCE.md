@@ -126,8 +126,8 @@ Use these values unless the user supplies a newer update:
 - Location: Lahore, Punjab, Pakistan
 - Phone: `+92 3006241919`
 - Email: `muhamadabraramjad@gmail.com`
-- LinkedIn: `https://www.linkedin.com/in/muhammad-abrar-07315a290/`
-- GitHub: `https://github.com/Abrar140`
+- LinkedIn: `https://www.linkedin.com/in/m-abrar-se/`
+- GitHub: `https://github.com/m-abrar-se`
 - LeetCode: `https://leetcode.com/u/abrar140/`
 - Portfolio: `https://abrarportfolio-two.vercel.app/`
 

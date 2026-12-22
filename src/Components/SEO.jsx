@@ -124,8 +124,8 @@ const SEO = ({ pathname }) => {
           },
           email: "mailto:muhamadabraramjad@gmail.com",
           sameAs: [
-            "https://www.linkedin.com/in/muhammad-abrar-07315a290/",
-            "https://github.com/Abrar140",
+            "https://www.linkedin.com/in/m-abrar-se/",
+            "https://github.com/m-abrar-se",
             "https://leetcode.com/u/abrar140/",
           ],
           alumniOf: {

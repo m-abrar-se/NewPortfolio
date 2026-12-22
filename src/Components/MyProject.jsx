@@ -33,7 +33,7 @@ const MyProjects = () => {
       ],
       description:
         "A real-time chatting application developed using the MERN stack (MongoDB, Express, React, Node.js). It features user authentication, real-time messaging, profile customization, and contact management, with instant updates powered by Socket.IO and file uploads managed by Multer.",
-      codeLink: "https://github.com/Abrar140/Chatt-App",
+      codeLink: "https://github.com/m-abrar-se/Chatt-App",
       videoLink: "https://www.youtube.com/watch?v=CCxrs0QwR68",
     },
 
@@ -52,7 +52,7 @@ const MyProjects = () => {
       languages: ["Express", "EJS", "Node.js", "MongoDB"],
       description:
         "Welcome to my Simple Bloging project! This web application allows users to create, read, update, and delete blogs, complete with user authentication and the ability for users to add comments to blogs. When the user is not signed in, they can only view blogs and cannot comment or add a blog.",
-      codeLink: "https://github.com/Abrar140/WebProjects",
+      codeLink: "https://github.com/m-abrar-se/WebProjects",
       videoLink: "https://youtu.be/AYKQ0kLkLSQ?feature=shared",
     },
     {

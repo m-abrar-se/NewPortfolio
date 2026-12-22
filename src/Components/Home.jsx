@@ -160,7 +160,7 @@ const Homepage = () => {
               {[
                 {
                   icon: <LinkedIn />,
-                  link: "https://www.linkedin.com/in/muhammad-abrar-07315a290/",
+                  link: "https://www.linkedin.com/in/m-abrar-se/",
                 },
                 {
                   icon: <Email />,
@@ -172,7 +172,7 @@ const Homepage = () => {
                 },
                 {
                   icon: <GitHub />,
-                  link: "https://github.com/Abrar140",
+                  link: "https://github.com/m-abrar-se",
                 },
               ].map((item, index) => (
                 <IconButton

@@ -109,12 +109,12 @@ const Contact = () => {
                   title: "LinkedIn",
                   value: (
                     <a
-      href="https://www.linkedin.com/in/muhammad-abrar-07315a290/"
+      href="https://www.linkedin.com/in/m-abrar-se/"
       target="_blank"
       rel="noopener noreferrer"
       style={{ color: colors.white, textDecoration: "none" }}
     >
-      muhammad-abrar-07315a290
+      m-abrar-se
     </a>
   ),
 
@@ -131,12 +131,12 @@ const Contact = () => {
                 title: "GitHub",
 value: (
     <a
-      href="https://github.com/Abrar140"
+      href="https://github.com/m-abrar-se"
       target="_blank"
       rel="noopener noreferrer"
       style={{ color: colors.white, textDecoration: "none" }}
     >
-      Abrar140
+      m-abrar-se
     </a>
   ),              },
 
