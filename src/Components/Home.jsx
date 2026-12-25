@@ -265,12 +265,8 @@ const Homepage = () => {
             <Box
               sx={{
                 position: "relative",
-                borderRadius: { xs: "28px", md: "36px" },
-                overflow: "hidden",
-                boxShadow: shadows.image,
                 width: "100%",
                 maxWidth: { xs: "300px", sm: "360px", md: "390px" },
-                border: `1px solid ${colors.border}`,
                 transform: { md: "rotate(1deg)" },
                 "&:hover": { transform: { md: "rotate(0deg) translateY(-4px)" } },
                 transition: "transform 0.35s ease",
@@ -279,7 +275,7 @@ const Homepage = () => {
               <img
                 src={AbrarImage}
                 alt="Muhammad Abrar"
-                style={{ width: "100%", display: "block", aspectRatio: "4 / 5", objectFit: "cover" }}
+                style={{ width: "100%", display: "block", objectFit: "contain" }}
               />
             </Box>
           </Box>
