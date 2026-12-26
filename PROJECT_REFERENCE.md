@@ -128,7 +128,7 @@ Use these values unless the user supplies a newer update:
 - Email: `muhamadabraramjad@gmail.com`
 - LinkedIn: `https://www.linkedin.com/in/m-abrar-se/`
 - GitHub: `https://github.com/m-abrar-se`
-- LeetCode: `https://leetcode.com/u/abrar140/`
+- LeetCode: `https://leetcode.com/u/m-abrar-se/`
 - Portfolio: `https://abrarportfolio-two.vercel.app/`
 
 Education:

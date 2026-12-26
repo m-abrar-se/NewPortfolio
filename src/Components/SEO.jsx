@@ -126,7 +126,7 @@ const SEO = ({ pathname }) => {
           sameAs: [
             "https://www.linkedin.com/in/m-abrar-se/",
             "https://github.com/m-abrar-se",
-            "https://leetcode.com/u/abrar140/",
+            "https://leetcode.com/u/m-abrar-se/",
           ],
           alumniOf: {
             "@type": "CollegeOrUniversity",

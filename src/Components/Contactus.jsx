@@ -149,12 +149,12 @@ value: (
                 title: "Leetcode",
  value: (
     <a
-      href="https://leetcode.com/u/abrar140/"
+      href="https://leetcode.com/u/m-abrar-se/"
       target="_blank"
       rel="noopener noreferrer"
       style={{ color: colors.white, textDecoration: "none" }}
     >
-      abrar140
+      m-abrar-se
     </a>
   ),              },
             ].map((item, index) => (
