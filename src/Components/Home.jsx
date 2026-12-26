@@ -107,7 +107,7 @@ const Homepage = () => {
                 fontSize: { xs: "12px", sm: "13px" },
               }}
             >
-              WELCOME TO MY PORTFOLIO
+              WELCOME TO MUHAMMAD ABRAR PORTFOLIO
             </Typography>
 
             <Typography

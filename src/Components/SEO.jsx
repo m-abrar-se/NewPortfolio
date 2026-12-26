@@ -113,6 +113,7 @@ const SEO = ({ pathname }) => {
           "@type": "Person",
           "@id": `${SITE_URL}/#person`,
           name: "Muhammad Abrar",
+          alternateName: "Abrar",
           url: SITE_URL,
           image: `${SITE_URL}/Abrar.png`,
           jobTitle: "Software Developer",
@@ -148,6 +149,7 @@ const SEO = ({ pathname }) => {
           "@id": `${SITE_URL}/#website`,
           url: SITE_URL,
           name: "Muhammad Abrar Portfolio",
+          alternateName: "Abrar Portfolio",
           description:
             "Software developer portfolio of Muhammad Abrar featuring projects, skills, experience, education, and contact details.",
           inLanguage: "en",
